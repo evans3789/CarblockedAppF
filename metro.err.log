@@ -1,0 +1,21 @@
+node:internal/fs/watchers:324
+    throw error;
+    ^
+
+Error: ENOENT: no such file or directory, watch 'C:\Users\TMP\Documents\CAD\CarblockedAppF\android\app\.cxx\RelWithDebInfo\24e2c6g5\arm64-v8a\CMakeFiles\CMakeTmp\CMakeFiles\cmTC_b9513.dir'
+    at FSWatcher.<computed> (node:internal/fs/watchers:316:19)
+    at Object.watch (node:fs:2521:36)
+    at #watchdir (C:\Users\TMP\Documents\CAD\CarblockedAppF\node_modules\metro-file-map\src\watchers\FallbackWatcher.js:123:33)
+    at C:\Users\TMP\Documents\CAD\CarblockedAppF\node_modules\metro-file-map\src\watchers\FallbackWatcher.js:223:31
+    at Walker.<anonymous> (C:\Users\TMP\Documents\CAD\CarblockedAppF\node_modules\metro-file-map\src\watchers\FallbackWatcher.js:362:5)
+    at Walker.emit (node:events:508:20)
+    at C:\Users\TMP\Documents\CAD\CarblockedAppF\node_modules\walker\lib\walker.js:69:16
+    at FSReqCallback.oncomplete (node:fs:180:23) {
+  errno: -4058,
+  syscall: 'watch',
+  code: 'ENOENT',
+  path: 'C:\\Users\\TMP\\Documents\\CAD\\CarblockedAppF\\android\\app\\.cxx\\RelWithDebInfo\\24e2c6g5\\arm64-v8a\\CMakeFiles\\CMakeTmp\\CMakeFiles\\cmTC_b9513.dir',
+  filename: 'C:\\Users\\TMP\\Documents\\CAD\\CarblockedAppF\\android\\app\\.cxx\\RelWithDebInfo\\24e2c6g5\\arm64-v8a\\CMakeFiles\\CMakeTmp\\CMakeFiles\\cmTC_b9513.dir'
+}
+
+Node.js v25.6.1

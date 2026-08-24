@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322238150936",
+    "project_id": "carblockedappf",
+    "storage_bucket": "carblockedappf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322238150936:android:17394a5c8743c1dd4d466d",
+        "android_client_info": {
+          "package_name": "com.carblocked.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5aqv_mP92apeK2C_C3k6xwykuyqtzpR4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
